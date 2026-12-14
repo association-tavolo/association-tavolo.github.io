@@ -4,12 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Association TAVOLO · Ranomafana, Madagascar</title>
-  <meta name="description" content="Association TAVOLO is a Malagasy association based in Ranomafana that links lemur research, student training and community education. Because true conservation start with people.">
+  <meta name="description" content="Association TAVOLO turns scientific results into science-informed conservation action and community outreach in Ranomafana, Madagascar. Because true conservation start with people.">
   <meta property="og:title" content="Association TAVOLO">
-  <meta property="og:description" content="Conservation science, student training and community education in Ranomafana, Madagascar.">
-  <meta property="og:image" content="assets/tavolo-logo.png">
+  <meta property="og:description" content="Protecting nature, empowering minds, uniting communities. Conservation science, student training and community well-being in Ranomafana, Madagascar.">
+  <meta property="og:image" content="assets/photos/world-lemur-day.jpg">
+  <meta name="theme-color" content="#492080">
   <link rel="icon" type="image/png" href="favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/league-gothic-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -17,18 +20,17 @@
 <header class="site-header">
   <div class="wrap header-inner">
     <a class="brand" href="#top" aria-label="Association TAVOLO, back to top">
-      <img src="assets/tavolo-icon.png" alt="" width="40" height="40">
-      <span>TAVOLO</span>
+      <img src="assets/emblem-dark.png" alt="" width="42" height="40">
+      <span class="brand-text"><small>Association</small>TAVOLO</span>
     </a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
     <nav id="site-nav" class="site-nav" aria-label="Main">
-      <a href="#about">About</a>
+      <a href="#who">Who we are</a>
       <a href="#work">What we do</a>
+      <a href="#impact">Our impact</a>
       <a href="#lemur-day">World Lemur Day</a>
-      <a href="#team">Team</a>
       <a href="#partners">Partners</a>
-      <a href="#join">Join</a>
-      <a href="#contact">Contact</a>
+      <a class="nav-cta" href="#join">Join us</a>
     </nav>
   </div>
 </header>
@@ -37,76 +39,110 @@
 
   <section class="hero">
     <img class="hero-bg" src="assets/photos/forest.jpg" alt="" width="1800" height="1350" fetchpriority="high">
-    <div class="wrap">
-      <h1 class="visually-hidden">Association TAVOLO</h1>
-      <img class="hero-logo" src="assets/tavolo-logo.png" alt="TAVOLO logo: a black-and-white ruffed lemur in a tree, with the words Because true conservation start with people" width="1280" height="426">
-      <p class="hero-lead">We study the black-and-white ruffed lemurs of Ranomafana, and we train the Malagasy students and neighbours who will look after their forest.</p>
-      <a class="hero-link" href="#work">What we do &darr;</a>
+    <div class="wrap hero-inner">
+      <div class="hero-text">
+        <p class="hero-kicker">Association</p>
+        <h1>TAVOLO</h1>
+        <p class="hero-tagline">Because true conservation start with people</p>
+        <p class="hero-slogan">Protecting nature,<br>empowering minds,<br>uniting communities.</p>
+        <div class="hero-actions">
+          <a class="btn btn-light" href="#work">What we do</a>
+          <a class="btn btn-ghost" href="#join">Join us</a>
+        </div>
+      </div>
+      <img class="hero-emblem" src="assets/emblem-white.png" alt="TAVOLO emblem: a black-and-white ruffed lemur looking out from the crown of a tree" width="280" height="264">
     </div>
   </section>
 
-  <section id="about" class="section">
+  <section id="who" class="section">
     <div class="wrap split">
       <div>
-      <h2>A Malagasy association, at home in Ranomafana</h2>
-      <p class="lead">TAVOLO is based at Ravinala, in Ranomafana. We are the local partner of the Ranomafana Ruffed Lemur Project.</p>
-      <p>Science alone does not keep a forest standing. The people around it do. So everything we learn in the field goes back out as training, for students and for the communities near the park.</p>
-      <p>Anyone can join, whatever their politics, religion or origin.</p>
+        <h2 class="display">Who we are</h2>
+        <p class="lead">Association TAVOLO is a Ranomafana-based association founded by Dr Andrea L. Baden, Dr Randall E. Junge and Ms Charline Rasoanarimalala.</p>
+        <p>Our office is at Ravinala, in Ranomafana. Our field sites are in Mangevo, about 35 km to the south.</p>
+        <blockquote class="mission">
+          <p>Our mission is to <strong>turn scientific results into science-informed conservation action and community outreach.</strong></p>
+          <p class="mission-mg" lang="mg">Mamadika ny vokam-pikarohana siantifika ho asa fiarovana zavaboary azo tsapain-tanana, no sady miaramientana amin’ny vondrono’olona ifotony.</p>
+        </blockquote>
       </div>
-      <img class="photo" src="assets/photos/village.jpg" alt="A village of thatched wooden houses in a clearing on a green hillside" width="1200" height="900" loading="lazy">
+      <img class="photo arch" src="assets/photos/village.jpg" alt="A village of thatched wooden houses in a clearing on a green hillside" width="1200" height="900" loading="lazy">
     </div>
   </section>
 
-  <section id="work" class="section section-alt">
+  <section id="work" class="section section-cream">
     <div class="wrap">
-      <h2>What we do</h2>
+      <h2 class="display">What we do</h2>
       <div class="work-wrap">
-      <img class="photo lemur" src="assets/photos/ruffed-lemur.jpg" alt="A black-and-white ruffed lemur on a branch, looking at the camera" width="1400" height="930" loading="lazy">
-      <ol class="work">
-        <li>
-          <h3>Follow the lemurs</h3>
-          <p>We track how black-and-white ruffed lemurs live, behave and breed. What they eat and their hormone levels tell us which trees to plant. Their health tells us where hunting and bushmeat hurt them most.</p>
-        </li>
-        <li>
-          <h3>Train students</h3>
-          <p>In the classroom, in the forest and in the lab: we train our own staff and students working toward their degrees, at every level.</p>
-        </li>
-        <li>
-          <h3>Pass it on</h3>
-          <p>The people we train go on to teach local communities and younger Malagasy students. One training session reaches far beyond the room.</p>
-        </li>
-      </ol>
+        <img class="photo lemur" src="assets/photos/ruffed-lemur.jpg" alt="A black-and-white ruffed lemur on a branch, looking at the camera" width="1400" height="930" loading="lazy">
+        <ol class="work">
+          <li>
+            <h3>Conservation science</h3>
+            <p>We monitor the demographics, behaviour and reproduction of <strong>black-and-white ruffed lemurs.</strong></p>
+          </li>
+          <li>
+            <h3>Student training</h3>
+            <p>We <strong>train students</strong> and graduates in the classroom, in the field and in the lab. They then teach their own communities and other young Malagasy students.</p>
+          </li>
+          <li>
+            <h3>Livelihoods and community well-being</h3>
+            <p>Protecting the forest means supporting the families who depend on it. We plant trees, run community workshops and build local skills, so <strong>conservation and community well-being grow together.</strong></p>
+          </li>
+        </ol>
       </div>
-      <img class="photo wide" src="assets/photos/community-work.jpg" alt="A crowd of community members and TAVOLO staff gathered around a trench on a red-earth worksite, with shovels and stones" width="1400" height="1050" loading="lazy">
-      <p class="aside">On a given week that means tree planting, workshops, field research or lab work.</p>
+    </div>
+  </section>
+
+  <section id="impact" class="section section-olive">
+    <div class="wrap">
+      <h2 class="display">Our impact</h2>
+      <div class="impact-grid">
+        <div class="impact-list">
+          <div class="impact">
+            <h3>Reforestation</h3>
+            <p>Guided by nutrition and hormone data.</p>
+          </div>
+          <div class="impact">
+            <h3>Wildlife, not wild meat</h3>
+            <p>Health data that guides anti-poaching and awareness.</p>
+          </div>
+          <div class="impact">
+            <h3>Community activities</h3>
+            <p>Tree planting, workshops, field research and lab assays.</p>
+          </div>
+        </div>
+        <img class="photo" src="assets/photos/community-work.jpg" alt="A crowd of community members and TAVOLO staff gathered around a trench on a red-earth worksite, with shovels and stones" width="1400" height="1050" loading="lazy">
+      </div>
     </div>
   </section>
 
   <section id="lemur-day" class="section">
-    <div class="wrap narrow">
-      <h2>World Lemur Day, 2026</h2>
-      <p class="lead"><span class="big">19</span> people from the community came to celebrate with us. <span class="big">11</span> of them were primary school teachers.</p>
-      <p>We handed out materials, banners and T-shirts.</p>
-    </div>
     <div class="wrap">
+      <h2 class="display">World Lemur Day</h2>
+      <div class="wld">
+        <div class="wld-text">
+          <p class="lead"><span class="big">19</span> people from the community celebrated World Lemur Day with us. <span class="big">11</span> of them were primary school teachers.</p>
+          <p>We set up our stand and handed out materials, banners and T-shirts.</p>
+        </div>
+        <img class="photo stand" src="assets/photos/world-lemur-day-stand.jpg" alt="Two TAVOLO team members in World Lemur Day T-shirts standing in front of a white tent, between two purple TAVOLO roll-up banners" width="1100" height="1467" loading="lazy">
+      </div>
       <img class="photo wide" src="assets/photos/world-lemur-day.jpg" alt="About twenty people in white World Lemur Day T-shirts with a ruffed lemur print, waving and smiling on the steps of a building" width="1600" height="1200" loading="lazy">
     </div>
   </section>
 
-  <section id="team" class="section section-alt">
+  <section id="team" class="section section-cream">
     <div class="wrap">
-      <h2>The people behind TAVOLO</h2>
+      <h2 class="display">The team</h2>
       <div class="team-grid">
         <div>
-          <h3>Founders and sponsors</h3>
+          <h3 class="label">Founders</h3>
           <ul class="people">
             <li>Dr Andrea L. Baden</li>
             <li>Dr Randall E. Junge</li>
-            <li>Charline Rasoanarimalala</li>
+            <li>Ms Charline Rasoanarimalala</li>
           </ul>
         </div>
         <div>
-          <h3>Executive bureau</h3>
+          <h3 class="label">Executive bureau</h3>
           <ul class="people">
             <li>Charline Rasoanarimalala <span>President</span></li>
             <li>Jean Pierre Lahitsara <span>Vice-President</span></li>
@@ -122,29 +158,29 @@
 
   <section id="partners" class="section">
     <div class="wrap">
-      <h2>Our partners</h2>
-      <p class="partners-intro">TAVOLO's work is made possible by the institutions that collaborate with us.</p>
+      <h2 class="display">Our partners</h2>
+      <p class="partners-intro">TAVOLO works with these institutions.</p>
       <ul class="partners">
-        <li><span class="partner-name">Columbus Zoo and Aquarium</span><span class="partner-place">Columbus, Ohio, USA</span></li>
-        <li><span class="partner-name">Hunter College</span><span class="partner-place">The City University of New York, USA</span></li>
-        <li><span class="partner-name">Ranomafana Ruffed Lemur Project</span><span class="partner-place">Ranomafana, Madagascar</span></li>
+        <li><img src="assets/partners/hunter-college.png" alt="Hunter College, The City University of New York" width="526" height="146" loading="lazy"></li>
+        <li><img src="assets/partners/columbus-zoo.png" alt="Columbus Zoo and Aquarium" width="210" height="138" loading="lazy"></li>
+        <li><img src="assets/partners/primate-molecular-ecology-lab.png" alt="Primate Molecular Ecology Lab" width="379" height="164" loading="lazy"></li>
       </ul>
     </div>
   </section>
 
-  <section id="join" class="section section-alt">
-    <div class="wrap narrow">
-      <h2>Join us</h2>
-      <p>If you are 18 or older and agree with our bylaws, you can become a member. It is free. You will meet the President for a short interview first.</p>
-      <p>Our work is paid for by donors. If your organisation wants to support conservation in Ranomafana, write to us.</p>
-    </div>
-  </section>
-
-  <section id="contact" class="section section-dark">
-    <div class="wrap narrow">
-      <h2>Write to us</h2>
-      <p><a class="email" href="mailto:associationtavolo@gmail.com">associationtavolo@gmail.com</a></p>
-      <p>Ravinala, Ranomafana, District of Ifanadiana, Madagascar</p>
+  <section id="join" class="section section-purple">
+    <div class="wrap split join">
+      <div>
+        <h2 class="display">Join us</h2>
+        <p class="lead">Membership is open to anyone 18 or older, regardless of political, religious or ethnic background, and there is no membership fee.</p>
+        <p>New members meet the President for a short interview. If your organisation would like to support our work, we would be glad to hear from you too.</p>
+      </div>
+      <div class="contact">
+        <h3 class="label">Contact</h3>
+        <p><a href="tel:+261342987209">+261 34 29 872 09</a></p>
+        <p><a href="mailto:associationtavolo@gmail.com">associationtavolo@gmail.com</a></p>
+        <p>Ravinala, Ranomafana<br>District of Ifanadiana, Madagascar</p>
+      </div>
     </div>
   </section>
 
@@ -152,7 +188,7 @@
 
 <footer class="site-footer">
   <div class="wrap footer-inner">
-    <img src="assets/tavolo-icon.png" alt="" width="36" height="36">
+    <p class="misaotra" lang="mg">Misaotra</p>
     <p>© <span id="year">2026</span> Association TAVOLO · Ranomafana, Madagascar<br><small>Registered under Ordinance No. 60-133 of 3 October 1960 on associations.</small></p>
   </div>
 </footer>

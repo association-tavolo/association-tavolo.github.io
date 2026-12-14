@@ -4,6 +4,8 @@ Static website for Association TAVOLO (Ranomafana, Madagascar), served with GitH
 
 - `index.html`: the whole site (one page with sections)
 - `styles.css`: styles, mobile-friendly
-- `assets/`: logo and icons
+- `assets/`: emblem, icons, photos, partner logos and fonts (League Gothic and Poppins, SIL Open Font License)
 
 To change text, edit `index.html` and commit to `main`. The site updates within a minute or two.
+
+Brand colours (from the flyer, roll-up and presentation): purple `#492080`, violet `#4c3899`, olive `#373e23`, cream `#eeebe3`.
