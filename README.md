@@ -4,6 +4,7 @@ Static website for Association TAVOLO (Ranomafana, Madagascar), served with GitH
 
 - `index.html`: the whole site (one page with sections)
 - `styles.css`: styles, mobile-friendly
+- `site.js`: menu and the small motions (mist, photo reveals, counters). The page works without it, and motion is switched off for visitors who ask their device for reduced motion
 - `assets/`: emblem, icons, photos, partner logos and fonts (League Gothic and Poppins, SIL Open Font License)
 
 To change text, edit `index.html` and commit to `main`. The site updates within a minute or two.

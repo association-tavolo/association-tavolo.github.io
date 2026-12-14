@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="no-js">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,6 +15,7 @@
   <link rel="preload" href="assets/fonts/league-gothic-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.className = "js";</script>
 </head>
 <body>
 
@@ -40,6 +41,8 @@
 
   <section class="hero">
     <img class="hero-bg" src="assets/photos/forest.jpg" alt="" width="1800" height="1350" fetchpriority="high">
+    <div class="mist mist-a" aria-hidden="true"></div>
+    <div class="mist mist-b" aria-hidden="true"></div>
     <div class="wrap hero-inner">
       <div class="hero-text">
         <p class="hero-kicker">Association</p>
@@ -60,8 +63,7 @@
         <p class="lead">Association TAVOLO is a Ranomafana-based association founded by Dr Andrea L. Baden, Dr Randall E. Junge and Ms Charline Rasoanarimalala.</p>
         <p>Our office is at Ravinala, in Ranomafana. Our field sites are in Mangevo, about 35 km to the south.</p>
         <blockquote class="mission">
-          <p class="mission-kicker">Our mission</p>
-          <p class="mission-en">To turn scientific results into science-informed conservation action and community outreach.</p>
+          <p class="mission-en">Our mission: to turn scientific results into science-informed conservation action and community outreach.</p>
           <p class="mission-mg" lang="mg">Mamadika ny vokam-pikarohana siantifika ho asa fiarovana zavaboary azo tsapain-tanana, no sady miaramientana amin’ny vondrono’olona ifotony.</p>
         </blockquote>
       </div>
@@ -121,8 +123,8 @@
       <h2 class="display">World Lemur Day</h2>
       <img class="photo wld-hero" src="assets/photos/world-lemur-day.jpg" alt="About twenty people in white World Lemur Day T-shirts with a ruffed lemur print, waving and smiling on the steps of a building" width="1600" height="1200" loading="lazy">
       <div class="wld">
-        <p class="wld-stat"><span class="big">19</span> people from the community celebrated World Lemur Day with us.</p>
-        <p class="wld-stat"><span class="big">11</span> of them were primary school teachers.</p>
+        <p class="wld-stat"><span class="big" data-count="19">19</span> people from the community celebrated World Lemur Day with us.</p>
+        <p class="wld-stat"><span class="big" data-count="11">11</span> of them were primary school teachers.</p>
         <figure class="wld-stand">
           <img class="photo" src="assets/photos/world-lemur-day-stand.jpg" alt="Two TAVOLO team members in World Lemur Day T-shirts standing in front of a white tent, between two purple TAVOLO roll-up banners" width="1100" height="1467" loading="lazy">
           <figcaption>Our stand. We handed out materials, banners and T-shirts.</figcaption>
@@ -178,7 +180,7 @@
         <p>New members meet the President for a short interview. If your organisation would like to support our work, we would be glad to hear from you too.</p>
       </div>
       <div class="contact">
-        <h3 class="label">Contact</h3>
+        <h3 class="contact-title">Contact</h3>
         <p><a href="tel:+261342987209">+261 34 29 872 09</a></p>
         <p><a href="mailto:associationtavolo@gmail.com">associationtavolo@gmail.com</a></p>
         <p>Ravinala, Ranomafana<br>District of Ifanadiana, Madagascar</p>
@@ -195,19 +197,6 @@
   </div>
 </footer>
 
-<script>
-  (function () {
-    var btn = document.querySelector('.menu-toggle');
-    var nav = document.getElementById('site-nav');
-    btn.addEventListener('click', function () {
-      var open = nav.classList.toggle('open');
-      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-    });
-    nav.addEventListener('click', function (e) {
-      if (e.target.tagName === 'A') { nav.classList.remove('open'); btn.setAttribute('aria-expanded', 'false'); }
-    });
-    document.getElementById('year').textContent = new Date().getFullYear();
-  })();
-</script>
+<script src="site.js" defer></script>
 </body>
 </html>
