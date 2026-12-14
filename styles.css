@@ -19,7 +19,7 @@
   --display: "League Gothic", "Oswald", "Arial Narrow", Impact, sans-serif;
   --body: "Poppins", -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
   --wrap: 1140px;
-  font-size: 16px;
+  font-size: 17px;
 }
 
 * { box-sizing: border-box; }
@@ -80,8 +80,7 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 /* Mission */
 .mission { margin: 2.4rem 0 0; padding: 0; }
 .mission p { margin: 0; }
-.mission-kicker { text-transform: uppercase; letter-spacing: .1em; font-size: .78rem; font-weight: 600; color: var(--purple); }
-.mission-en { font-family: var(--display); text-transform: uppercase; font-size: clamp(1.7rem, 3vw, 2.2rem); line-height: 1.05; color: var(--purple); margin-top: .4rem !important; }
+.mission-en { font-size: clamp(1.15rem, 1.8vw, 1.35rem); line-height: 1.5; font-weight: 500; color: var(--purple); padding-top: 1.4rem; border-top: 3px solid var(--purple); max-width: 34ch; }
 .mission-mg { margin-top: .9rem !important; font-style: italic; color: var(--ink-soft); font-size: .92rem; }
 
 /* What we do */
@@ -92,18 +91,20 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 .work li:last-child { border-bottom: 1px solid #d6d1c4; }
 .work li::before { content: counter(w, decimal-leading-zero); grid-row: span 2; font-family: var(--display); font-size: 2.8rem; line-height: .9; color: var(--purple); }
 .work h3 { text-transform: uppercase; letter-spacing: .04em; color: var(--purple); font-size: .95rem; }
-.work p { margin: 0; color: var(--ink-soft); }
+.work p { margin: 0; color: var(--ink-soft); font-size: 1rem; }
 .work strong { color: var(--ink); }
 
 /* Impact */
-.impact-grid { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.impact-grid { display: grid; grid-template-columns: 1fr 1.1fr; grid-template-areas: "list photo" "quote photo"; gap: 2.5rem clamp(2rem, 5vw, 4rem); align-items: start; }
+.impact-list { grid-area: list; }
+.impact-grid > .photo { grid-area: photo; height: 100%; min-height: 420px; }
+.impact-grid .brand-quote { grid-area: quote; align-self: end; }
 .impact-list { display: grid; }
 .impact { border-top: 1px solid rgba(255,255,255,.3); padding: 1.3rem 0; }
 .impact:last-child { border-bottom: 1px solid rgba(255,255,255,.3); }
 .impact h3 { font-family: var(--display); font-weight: 400; text-transform: uppercase; font-size: 1.9rem; line-height: 1; letter-spacing: .02em; margin-bottom: .4rem; }
-.impact p { margin: 0; opacity: .85; font-style: italic; }
-.section-olive .photo { aspect-ratio: 4 / 3; }
-.brand-quote { font-family: var(--display); text-transform: uppercase; font-size: clamp(2.4rem, 5.5vw, 4.2rem); line-height: .95; text-align: right; margin: 3.5rem 0 0 auto; max-width: 14ch; color: #fff; }
+.impact p { margin: 0; opacity: .88; }
+.brand-quote { font-family: var(--display); text-transform: uppercase; font-size: clamp(2.4rem, 4.6vw, 3.8rem); line-height: .95; text-align: left; margin: 0; max-width: 14ch; color: #fff; }
 
 /* World Lemur Day */
 .wld-hero { aspect-ratio: 16 / 8; }
@@ -125,7 +126,9 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 .partners-intro { color: var(--ink-soft); margin-top: -.6rem; }
 .partners { list-style: none; margin: 2.4rem 0 0; padding: 2.4rem 0 0; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 2.5rem 3rem; }
 .partners li { display: flex; align-items: center; }
-.partners img { height: 72px; width: auto; max-width: 100%; mix-blend-mode: multiply; }
+.partners img { height: 64px; width: auto; max-width: 100%; mix-blend-mode: multiply; }
+.partners .logo-zoo img { height: 96px; }
+.partners .logo-hunter img { height: 58px; }
 
 /* Join + contact */
 .join { align-items: start; }
@@ -152,6 +155,10 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
   .site-nav .nav-cta { margin: .8rem 1.25rem 0; text-align: center; border-top: 0; }
   .hero-inner, .split, .work-wrap, .impact-grid, .wld, .team-grid { grid-template-columns: 1fr; }
   .hero-emblem { width: 150px; justify-self: start; order: -1; }
+  .mist { display: none; }
+  .hero-bg { animation: none; }
+  .impact-grid { grid-template-areas: "list" "photo" "quote"; }
+  .impact-grid > .photo { min-height: 0; height: auto; aspect-ratio: 4 / 3; }
   .hero::after { background: linear-gradient(180deg, rgba(51,21,92,.9), rgba(73,32,128,.78)); }
   .photo.arch, .work-wrap .lemur { aspect-ratio: 4 / 3; position: static; }
   .photo.arch { border-radius: 22px; }
@@ -203,9 +210,9 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 /* What we do: the item being read lights up */
 .work li::before, .work h3, .work p { transition: color .4s, opacity .4s; }
 @media (min-width: 901px) {
-  .js .work li { opacity: .45; transition: opacity .4s; }
-  .js .work li.active { opacity: 1; }
-  .no-io .work li { opacity: 1; }
+  .js .work li::before { color: var(--lavender); }
+  .js .work li.active::before { color: var(--purple); }
+  .no-io .work li::before { color: var(--purple); }
 }
 
 /* Photos unveil once */
@@ -226,6 +233,6 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .hero-kicker, .js .hero h1, .js .hero-slogan, .js .hero-actions, .js .hero-emblem { opacity: 1; letter-spacing: .08em; }
-  .js .work li { opacity: 1; }
+  .js .work li::before { color: var(--purple); }
   .mist { display: none; }
 }
