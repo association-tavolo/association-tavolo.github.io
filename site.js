@@ -31,12 +31,15 @@
   if (!('IntersectionObserver' in window)) { root.classList.add('no-io'); return; }
 
   // Underline the section you are reading
+  var headerCta = document.querySelector('.header-cta');
   var links = {};
   nav.querySelectorAll('a[href^="#"]').forEach(function (a) { links[a.getAttribute('href').slice(1)] = a; });
   var spy = new IntersectionObserver(function (entries) {
     entries.forEach(function (en) {
-      if (en.isIntersecting && links[en.target.id]) {
-        Object.keys(links).forEach(function (k) { links[k].classList.remove('current'); });
+      if (!en.isIntersecting) return;
+      Object.keys(links).forEach(function (k) { links[k].classList.remove('current'); });
+      headerCta.classList.toggle('current', en.target.id === 'join');
+      if (links[en.target.id]) {
         links[en.target.id].classList.add('current');
         if (nav.scrollWidth > nav.clientWidth) {
           var a = links[en.target.id];
@@ -46,6 +49,7 @@
     });
   }, { rootMargin: '-45% 0px -50% 0px' });
   document.querySelectorAll('main section[id]').forEach(function (s) { spy.observe(s); });
+  // at the very top nothing is highlighted: the hero (#home) has no menu link
 
   // "What we do": light up the item nearest the middle of the screen
   var items = Array.prototype.slice.call(document.querySelectorAll('.work li'));
@@ -118,14 +122,17 @@
   }, { threshold: 0.6 });
   counters.forEach(function (c) { count.observe(c); });
 
-  // The brand quote rises word by word
+  // The brand quote rises word by word (re-run when the language changes)
   var quote = document.querySelector('.brand-quote');
-  if (quote) {
-    var words = quote.textContent.trim().split(/\s+/);
-    quote.setAttribute('aria-label', quote.textContent.trim());
-    quote.innerHTML = words.map(function (w, i) {
+  window.tavoloSplitQuote = function (q) {
+    var text = q.textContent.trim();
+    q.setAttribute('aria-label', text);
+    q.innerHTML = text.split(/\s+/).map(function (w, i) {
       return '<span class="w" aria-hidden="true" style="--i:' + i + '"><span>' + w + '</span></span>';
     }).join(' ');
+  };
+  if (quote) {
+    window.tavoloSplitQuote(quote);
     new IntersectionObserver(function (entries, obs) {
       entries.forEach(function (en) {
         if (en.isIntersecting) { quote.classList.add('in'); obs.unobserve(quote); }
