@@ -175,7 +175,8 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
   .header-cta { display: block; position: absolute; top: .6rem; right: 0; }
   .lang { position: absolute; top: .85rem; right: 6.6rem; margin: 0; }
   .site-header.scrolled .header-inner { min-height: 0; }
-  .hero-inner, .split, .work-wrap, .impact-grid,   .hero-emblem { width: 150px; justify-self: start; order: -1; }
+  .hero-inner, .split, .work-wrap, .impact-grid, .event, .join-grid { grid-template-columns: 1fr; }
+  .event-photo { min-height: 0; aspect-ratio: 4 / 3; height: auto; }
   .mist { display: none; }
   .hero-bg { animation: none; }
   .impact-grid { grid-template-areas: "list" "photo" "quote"; }
@@ -186,7 +187,7 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
   .photo.wide { aspect-ratio: 4 / 3; }
   .partners { justify-content: center; }
   .partners img { height: 60px; }
-        .brand-quote { text-align: left; margin-left: 0; }
+  .brand-quote { text-align: left; margin-left: 0; }
 }
 
 /* ---------- Motion ---------- */
@@ -239,6 +240,11 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 .photo.arch.veil { clip-path: inset(100% 0 0 0 round 999px 999px 12px 12px); }
 .photo.veil.in { clip-path: inset(0 0 0 0 round 12px); transform: none; }
 .photo.arch.veil.in { clip-path: inset(0 0 0 0 round 999px 999px 12px 12px); }
+
+@media (max-width: 900px) {
+  .photo.arch.veil { clip-path: inset(100% 0 0 0 round 22px); }
+  .photo.arch.veil.in { clip-path: inset(0 0 0 0 round 22px); }
+}
 
 /* Brand quote rises word by word */
 .brand-quote .w { display: inline-block; overflow: hidden; vertical-align: top; padding-top: .05em; }

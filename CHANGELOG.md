@@ -3,6 +3,13 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v10
+- Fixed the phone layout: the "Who we are" village photo (the arch) had shrunk to
+  nothing on phones. A broken rule had also kept "What we do", "Our impact",
+  the event card and the Join section in squeezed columns on small screens.
+  They now stack in one column again.
+- On phones the village photo reveals with the same rounded corners it ends with.
+
 ## v9
 - Fixed "start" → "starts" in the quote, page description and search data.
 - Join us button stays visible (outlined) inside the purple Join section.
