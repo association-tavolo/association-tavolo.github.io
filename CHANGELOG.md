@@ -3,6 +3,11 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v19
+- Style and script links carry the version number (styles.css?v=19 …), so browsers
+  load the new files after each update instead of an old cached copy. Bump it with
+  every release.
+
 ## v18
 - Hero: a looping video of a black-and-white ruffed lemur (Varecia variegata) in the
   forest fades in on the right of the hero, its left edge melting into the forest photo. Free clip from Pixabay (Pixabay Content
