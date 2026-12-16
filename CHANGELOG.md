@@ -3,6 +3,12 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v23
+- Our impact: the dark olive-green background is gone; the section is now white with
+  dark text, purple quote and light grey lines.
+- What we do and Our impact: the lemur photo and the community work photo are plain,
+  with square corners.
+
 ## v22
 - Phones get the same experience as computers: the looping lemur video now plays in
   the hero on phones too (filling the hero behind the words), with the drifting mist,
