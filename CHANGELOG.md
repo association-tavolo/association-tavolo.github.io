@@ -3,6 +3,12 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v13
+- Join us: a red "Fill in the membership form" button (French: "Remplir le formulaire
+  d’adhésion") opens the TAVOLO membership Google Form in a new tab. The form asks
+  for name, phone/WhatsApp, email (optional), where you live, occupation or studies,
+  why you want to join, and a confirmation of being 18 or older.
+
 ## v12
 - A looping lemur in the hero: an original drawing of a black-and-white ruffed lemur
   on a branch (no outside artwork, so no copyright issue). It swings its tail,

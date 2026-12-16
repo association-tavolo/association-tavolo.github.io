@@ -312,3 +312,9 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 @media (prefers-reduced-motion: reduce) {
   .js .hero-lemur { opacity: 1; }
 }
+
+/* Join us: link to the membership Google Form */
+.join-form { margin-top: 1.6rem; }
+.btn-red { background: var(--red); border-color: var(--red); color: #fff; transition: background .3s, border-color .3s; }
+.section-purple a.btn-red { color: #fff; text-decoration: none; }
+.btn-red:hover, .section-purple a.btn-red:hover { background: var(--red-deep); border-color: #fff; color: #fff; }

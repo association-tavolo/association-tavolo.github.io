@@ -36,6 +36,7 @@
   "partners.intro": "TAVOLO travaille avec ces institutions.",
   "join.lead": "L’adhésion est ouverte à toute personne de 18 ans ou plus, sans distinction d’appartenance politique, religieuse ou ethnique. Elle est gratuite.",
   "join.p": "Les nouveaux membres rencontrent la Présidente lors d’un court entretien.",
+  "join.btn": "Remplir le formulaire d’adhésion",
   "support.p": "Notre travail est financé par des donateurs et des institutions partenaires. Si votre organisation souhaite financer un projet, accueillir des étudiants ou travailler avec nous à Ranomafana, écrivez-nous.",
   "support.btn": "Devenir partenaire",
   "contact.address": "Ravinala, Ranomafana<br>District d’Ifanadiana, Madagascar",
