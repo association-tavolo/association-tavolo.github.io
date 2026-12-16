@@ -32,6 +32,7 @@
   "news.wld.s1": "<span class=\"big\" data-count=\"19\">19</span> membres de la communauté ont participé",
   "news.wld.s2": "<span class=\"big\" data-count=\"11\">11</span> d’entre eux enseignants du primaire",
   "news.wld.cap": "Notre stand. Nous avons distribué du matériel, des banderoles et des T-shirts.",
+  "news.wld.cap2": "Le groupe TAVOLO au défilé de la Journée mondiale des lémuriens.",
   "news.school.d": "Août 2026",
   "news.school.t": "Une nouvelle école à Ambinanindranofotaka",
   "news.school.p": "Nous avons construit une nouvelle école pour les enfants d’Ambinanindranofotaka, dans les collines de la région de Ranomafana. Le bâtiment blanchi à la chaux compte plusieurs salles de classe aux portes et volets verts, un toit vert avec gouttières et une véranda couverte qui protège les entrées de la pluie et du soleil. En août 2026, le village s’est rassemblé avec nous pour l’inaugurer.",

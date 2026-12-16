@@ -3,6 +3,11 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v21
+- News & events, World Lemur Day: a third photo, the TAVOLO group in the parade
+  beside the Association TAVOLO sign, in the slider and as a small photo under the stand,
+  with a caption in English and French. Resized for the web, location data removed.
+
 ## v20
 - Ready for Google: added robots.txt and sitemap.xml, a canonical link, robots,
   keywords, Open Graph and Twitter card tags, and more detail in the structured
