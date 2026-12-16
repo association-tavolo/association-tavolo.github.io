@@ -3,6 +3,13 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v12
+- A looping lemur in the hero: an original drawing of a black-and-white ruffed lemur
+  on a branch (no outside artwork, so no copyright issue). It swings its tail,
+  looks around, breathes and blinks; it holds still for visitors who turn off motion.
+- Fireflies now only drift in the hero at the top of the page, not in
+  "Our impact", Join us or the footer.
+
 ## v11
 - Added Columbus Zoo red (#B2111B, from their logo) as an accent next to TAVOLO purple:
   Join us buttons, section labels, "What we do" numbers, event figures, the mission
