@@ -71,21 +71,45 @@
 
   if (still) return;
 
-  // Photos unveil once. Watch the photo's container: a fully clipped
-  // photo counts as invisible, so it would never report itself.
-  var photos = document.querySelectorAll('main .photo:not(.hero-bg)');
-  var unveil = new IntersectionObserver(function (entries, obs) {
-    entries.forEach(function (en) {
-      if (en.isIntersecting) { en.target._photo.classList.add('in'); obs.unobserve(en.target); }
-    });
-  }, { rootMargin: '0px 0px -12% 0px' });
-  photos.forEach(function (p) {
-    var box = p.parentElement;
-    if (box._photo) return; // one photo per box; any extra just stays visible
-    box._photo = p;
-    p.classList.add('veil');
-    unveil.observe(box);
+  // Parallax: the big photos drift more slowly than the page as you scroll.
+  // Each photo gets a frame that keeps its size and shape; the picture inside
+  // is a little larger and slides up or down within it.
+  var frames = [];
+  document.querySelectorAll('main .photo.fade-left, main .work-wrap .lemur, main .impact-grid > .photo').forEach(function (img) {
+    var pos = getComputedStyle(img).objectPosition;
+    var box = document.createElement('div');
+    box.className = img.className + ' px';
+    img.className = 'px-img';
+    img.style.objectPosition = pos;
+    img.parentNode.insertBefore(box, img);
+    box.appendChild(img);
+    frames.push({ box: box, img: img });
   });
+  function collectSlides() {
+    document.querySelectorAll('.em-slide').forEach(function (s) {
+      var img = s.querySelector('.photo');
+      if (!img || s._px) return;
+      s._px = true; s.classList.add('px');
+      frames.push({ box: s, img: img });
+    });
+  }
+  var pxTicking = false;
+  function parallax() {
+    pxTicking = false;
+    var vh = window.innerHeight;
+    frames.forEach(function (f) {
+      var r = f.box.getBoundingClientRect();
+      if (r.bottom < -100 || r.top > vh + 100 || !r.height) return;
+      var p = (r.top + r.height / 2 - vh / 2) / (vh / 2 + r.height / 2); // -1 .. 1
+      p = Math.max(-1, Math.min(1, p));
+      f.img.style.transform = 'translate3d(0,' + (p * r.height * 0.08).toFixed(1) + 'px,0) scale(1.2)';
+    });
+  }
+  function ask() { if (!pxTicking) { pxTicking = true; requestAnimationFrame(parallax); } }
+  window.addEventListener('scroll', ask, { passive: true });
+  window.addEventListener('resize', ask);
+  document.addEventListener('DOMContentLoaded', function () { collectSlides(); ask(); });
+  ask();
 
   // Section headings rise from behind a mask; divider lines draw across
   var once = new IntersectionObserver(function (entries, obs) {

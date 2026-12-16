@@ -3,6 +3,12 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v27
+- Photos: the morph intro is replaced by parallax. The big photos (Who we are,
+  What we do, Our impact and the News & events sliders) drift more slowly than the
+  page as you scroll, inside frames that keep their shape. Reduced motion keeps
+  them still.
+
 ## v26
 - Photos now morph in as you scroll to them: each starts as a soft, blurred rounded
   shape and grows into the full photo as it comes into focus (instead of the
