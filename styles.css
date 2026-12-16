@@ -327,3 +327,8 @@ figure.is-shown .pickable { filter: brightness(1.08) saturate(1.1); }
 @media (max-width: 900px) {
   .event-media { min-height: 0; aspect-ratio: 4 / 3; }
 }
+
+/* Hero: looping lemur video over the forest photo (wide screens only) */
+.hero-video { position: absolute; top: 0; right: 0; bottom: 0; width: 62%; height: 100%; object-fit: cover; object-position: 50% 35%; z-index: -2; opacity: 0; transition: opacity 1.6s ease; -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.5) 20%, #000 45%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.5) 20%, #000 45%); }
+.hero-video.on { opacity: 1; }
+@media (max-width: 900px) { .hero-video { display: none; } }

@@ -3,6 +3,13 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v18
+- Hero: a looping video of a black-and-white ruffed lemur (Varecia variegata) in the
+  forest fades in on the right of the hero, its left edge melting into the forest photo. Free clip from Pixabay (Pixabay Content
+  License), mirrored so the lemur sits on the right, played forward and back for a
+  seamless 11-second loop, 1280 px, muted, about 0.6 MB. Phones, data-saver mode and
+  reduced motion keep the still photo; the video pauses when scrolled away.
+
 ## v17
 - News & events: instead of a pop-up, the big photo of each card is now a slider
   of all that card's photos, with arrows, swiping, a counter and captions.
