@@ -297,3 +297,11 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 .btn-red { background: var(--red); border-color: var(--red); color: #fff; transition: background .3s, border-color .3s; }
 .section-purple a.btn-red { color: #fff; text-decoration: none; }
 .btn-red:hover, .section-purple a.btn-red:hover { background: var(--red-deep); border-color: #fff; color: #fff; }
+
+/* News: several event cards, newest first */
+.event + .event { margin-top: 2rem; }
+.event-text { margin: -.4rem 0 0; color: var(--ink-soft); }
+.event-gallery { display: grid; grid-template-columns: repeat(3, 1fr); gap: .7rem; margin-top: auto; }
+.event-gallery figure { margin: 0; }
+.event-gallery .photo { aspect-ratio: 4 / 3; border-radius: 8px; }
+.event-gallery figcaption { color: var(--ink-soft); font-size: .78rem; line-height: 1.35; margin-top: .35rem; }

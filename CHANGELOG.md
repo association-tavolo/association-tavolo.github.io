@@ -3,6 +3,12 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v15
+- News & events: a second card, "A new school in Ambinanindranofotaka" (August 2026),
+  with a description in English and French, the school seen from the path, and
+  three smaller photos: the opening with the village, the classrooms and the building.
+  Photos resized for the web, with their location data removed.
+
 ## v14
 - Removed the lemur drawing from the hero.
 
