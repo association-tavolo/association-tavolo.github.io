@@ -3,6 +3,12 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v28
+- Publishing: added a .nojekyll file. GitHub now copies the site as it is instead of
+  running it through Jekyll, which the plain HTML site never needed. Builds are
+  quicker and no longer fail when GitHub's metadata server has a brief outage
+  (as happened once on 16 December 2026, run 49754133883).
+
 ## v27
 - Photos: the morph intro is replaced by parallax. The big photos (Who we are,
   What we do, Our impact and the News & events sliders) drift more slowly than the
