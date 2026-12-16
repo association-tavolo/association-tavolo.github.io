@@ -3,6 +3,13 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v11
+- Added Columbus Zoo red (#B2111B, from their logo) as an accent next to TAVOLO purple:
+  Join us buttons, section labels, "What we do" numbers, event figures, the mission
+  rule, menu underline, reading-progress line and a stripe above the footer.
+- "Who we are" village photo: the arch frame is gone; the photo now fades in from
+  its left edge into the page, and reveals from right to left.
+
 ## v10
 - Fixed the phone layout: the "Who we are" village photo (the arch) had shrunk to
   nothing on phones. A broken rule had also kept "What we do", "Our impact",
