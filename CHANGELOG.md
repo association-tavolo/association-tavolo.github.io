@@ -3,6 +3,13 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v22
+- Phones get the same experience as computers: the looping lemur video now plays in
+  the hero on phones too (filling the hero behind the words), with the drifting mist,
+  the slowly moving forest, and the "What we do" items lighting up as you read.
+  Visitors who ask for reduced motion or data saving still get the still photo.
+- The World Lemur Day parade thumbnail is framed on the Association TAVOLO sign.
+
 ## v21
 - News & events, World Lemur Day: a third photo, the TAVOLO group in the parade
   beside the Association TAVOLO sign, in the slider and as a small photo under the stand,

@@ -181,8 +181,6 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
   .site-header.scrolled .header-inner { min-height: 0; }
   .hero-inner, .split, .work-wrap, .impact-grid, .event, .join-grid { grid-template-columns: 1fr; }
   .event-photo { min-height: 0; aspect-ratio: 4 / 3; height: auto; }
-  .mist { display: none; }
-  .hero-bg { animation: none; }
   .impact-grid { grid-template-areas: "list" "photo" "quote"; }
   .impact-grid > .photo { min-height: 0; height: auto; aspect-ratio: 4 / 3; }
   .hero::after { background: linear-gradient(180deg, rgba(51,21,92,.9), rgba(73,32,128,.78)); }
@@ -232,11 +230,9 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 
 /* What we do: the item being read lights up */
 .work li::before, .work h3, .work p { transition: color .4s, opacity .4s; }
-@media (min-width: 901px) {
-  .js .work li::before { color: var(--lavender); }
-  .js .work li.active::before { color: var(--red); }
-  .no-io .work li::before { color: var(--red); }
-}
+.js .work li::before { color: var(--lavender); }
+.js .work li.active::before { color: var(--red); }
+.no-io .work li::before { color: var(--red); }
 
 /* Photos unveil once */
 .photo.veil { clip-path: inset(0 0 100% 0 round 12px); transform: scale(1.06); transition: clip-path 1.1s cubic-bezier(.65,0,.35,1), transform 1.6s cubic-bezier(.16,1,.3,1); }
@@ -328,7 +324,12 @@ figure.is-shown .pickable { filter: brightness(1.08) saturate(1.1); }
   .event-media { min-height: 0; aspect-ratio: 4 / 3; }
 }
 
-/* Hero: looping lemur video over the forest photo (wide screens only) */
+/* Hero: looping lemur video over the forest photo */
 .hero-video { position: absolute; top: 0; right: 0; bottom: 0; width: 62%; height: 100%; object-fit: cover; object-position: 50% 35%; z-index: -2; opacity: 0; transition: opacity 1.6s ease; -webkit-mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.5) 20%, #000 45%); mask-image: linear-gradient(90deg, transparent 0%, rgba(0,0,0,.5) 20%, #000 45%); }
 .hero-video.on { opacity: 1; }
-@media (max-width: 900px) { .hero-video { display: none; } }
+@media (max-width: 900px) {
+  /* Phones: the lemur fills the hero and shows through below the words */
+  .hero-video { width: 100%; object-position: 60% 35%; -webkit-mask-image: linear-gradient(180deg, rgba(0,0,0,.35) 0%, #000 55%); mask-image: linear-gradient(180deg, rgba(0,0,0,.35) 0%, #000 55%); }
+  .hero::after { background: linear-gradient(180deg, rgba(51,21,92,.88), rgba(73,32,128,.55) 70%, rgba(40,16,72,.7)); }
+}
+.event-stand .photo[src*="parade"] { object-position: 78% 60%; }

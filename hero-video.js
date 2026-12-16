@@ -1,12 +1,12 @@
 /* Hero background video: a black-and-white ruffed lemur in the forest
    (Pixabay, free under the Pixabay Content License; mirrored and looped).
-   Loaded only on wider screens, never with reduced motion or data saving,
-   so phones keep the still forest photo. */
+   Plays on phones and computers alike; skipped only for reduced motion or
+   data saving, which keep the still forest photo. */
 (function () {
   var v = document.querySelector('.hero-video');
   if (!v) return;
   var c = navigator.connection;
-  if (window.matchMedia('(max-width: 900px), (prefers-reduced-motion: reduce)').matches) return;
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   if (c && (c.saveData || /2g/.test(c.effectiveType || ''))) return;
   v.src = v.dataset.src;
   v.addEventListener('playing', function () { v.classList.add('on'); }, { once: true });
