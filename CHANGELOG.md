@@ -3,6 +3,11 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v24
+- The footer shows the version as "V24" instead of "Version 24".
+- Language switch: a flag beside each language (🇬🇧 EN, 🇫🇷 FR), stacked one above
+  the other instead of side by side.
+
 ## v23
 - Our impact: the dark olive-green background is gone; the section is now white with
   dark text, purple quote and light grey lines.
