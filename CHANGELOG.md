@@ -3,6 +3,11 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v17
+- News & events: instead of a pop-up, the big photo of each card is now a slider
+  of all that card's photos, with arrows, swiping, a counter and captions.
+  Clicking a small photo shows it in the big view (its caption turns red).
+
 ## v16
 - News & events photos are clickable: each opens full screen, and you can swipe,
   scroll sideways, use the arrows or the keyboard to move through that card's

@@ -306,26 +306,24 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 .event-gallery .photo { aspect-ratio: 4 / 3; border-radius: 8px; }
 .event-gallery figcaption { color: var(--ink-soft); font-size: .78rem; line-height: 1.35; margin-top: .35rem; }
 
-/* News photos open in a full-screen viewer you can swipe or scroll through */
-.zoomable { cursor: zoom-in; transition: filter .3s, transform .3s; }
-.zoomable:hover { filter: brightness(1.06); }
-.zoomable:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
-.lb-open, .lb-open body { overflow: hidden; }
-.lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(23,18,31,.94); display: flex; align-items: center; justify-content: center; }
-.lightbox[hidden] { display: none; }
-.lb-track { width: 100%; height: 100%; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; outline: none; }
-.lb-track::-webkit-scrollbar { display: none; }
-.lb-slide { flex: 0 0 100%; height: 100%; margin: 0; scroll-snap-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 4.5rem 4.5rem 3.5rem; gap: .8rem; }
-.lb-slide img { max-width: 100%; max-height: calc(100% - 2.5rem); width: auto; height: auto; border-radius: 8px; box-shadow: 0 20px 60px rgba(0,0,0,.5); }
-.lb-slide figcaption { color: #fff; font-size: .95rem; text-align: center; }
-.lightbox button { position: absolute; border: 0; background: rgba(255,255,255,.12); color: #fff; width: 3rem; height: 3rem; border-radius: 50%; font-size: 2rem; line-height: 1; cursor: pointer; display: grid; place-items: center; transition: background .25s; }
-.lightbox button:hover, .lightbox button:focus-visible { background: var(--red); outline: none; }
-.lightbox button:disabled { opacity: .25; cursor: default; background: rgba(255,255,255,.12); }
-.lb-close { top: 1rem; right: 1rem; }
-.lb-prev { left: 1rem; top: 50%; transform: translateY(-50%); }
-.lb-next { right: 1rem; top: 50%; transform: translateY(-50%); }
-.lb-count { position: absolute; top: 1.6rem; left: 50%; transform: translateX(-50%); margin: 0; color: rgba(255,255,255,.75); font-size: .85rem; letter-spacing: .08em; }
+/* News: the big photo is a slider of all the card's photos */
+.event-media { position: relative; min-height: 420px; overflow: hidden; background: var(--ink); }
+.em-track { position: absolute; inset: 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; outline: none; }
+.em-track::-webkit-scrollbar { display: none; }
+.em-track:focus-visible { box-shadow: inset 0 0 0 3px var(--red); }
+.em-slide { flex: 0 0 100%; margin: 0; position: relative; scroll-snap-align: center; }
+.em-slide .photo { width: 100%; height: 100%; min-height: 0; aspect-ratio: auto; object-fit: cover; border-radius: 0; }
+.em-slide figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2.5rem 1.2rem 1rem; color: #fff; font-size: .92rem; background: linear-gradient(transparent, rgba(23,18,31,.75)); }
+.event-media button { position: absolute; top: 50%; transform: translateY(-50%); z-index: 2; border: 0; width: 2.8rem; height: 2.8rem; border-radius: 50%; background: rgba(255,255,255,.88); color: var(--ink); font-size: 1.9rem; line-height: 1; cursor: pointer; display: grid; place-items: center; box-shadow: 0 4px 16px rgba(0,0,0,.25); transition: background .25s, color .25s, opacity .25s; }
+.event-media button:hover, .event-media button:focus-visible { background: var(--red); color: #fff; outline: none; }
+.event-media button:disabled { opacity: 0; pointer-events: none; }
+.em-prev { left: .9rem; } .em-next { right: .9rem; }
+.em-count { position: absolute; top: .9rem; right: .9rem; z-index: 2; margin: 0; padding: .15rem .6rem; border-radius: 999px; background: rgba(23,18,31,.6); color: #fff; font-size: .78rem; letter-spacing: .06em; }
+.pickable { cursor: pointer; transition: box-shadow .25s, filter .25s; }
+.pickable:hover { filter: brightness(1.06); }
+figure.is-shown figcaption { color: var(--red); font-weight: 600; }
+figure.is-shown .pickable { filter: brightness(1.08) saturate(1.1); }
+.pickable:focus-visible { outline: 3px solid var(--red); outline-offset: 3px; }
 @media (max-width: 900px) {
-  .lb-slide { padding: 4rem .8rem 3rem; }
-  .lb-prev, .lb-next { top: auto; bottom: 1rem; transform: none; }
+  .event-media { min-height: 0; aspect-ratio: 4 / 3; }
 }
