@@ -234,11 +234,12 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 .js .work li.active::before { color: var(--red); }
 .no-io .work li::before { color: var(--red); }
 
-/* Photos unveil once */
-.photo.veil { clip-path: inset(0 0 100% 0 round 12px); transform: scale(1.06); transition: clip-path 1.1s cubic-bezier(.65,0,.35,1), transform 1.6s cubic-bezier(.16,1,.3,1); }
-.photo.fade-left.veil { clip-path: inset(0 0 0 100%); }
-.photo.veil.in { clip-path: inset(0 0 0 0 round 12px); transform: none; }
-.photo.fade-left.veil.in { clip-path: inset(0 0 0 0); }
+/* Photos morph in once: a soft rounded blob, slightly blurred, grows and
+   reshapes into the full photo and comes into focus */
+.photo.veil { clip-path: inset(14% 18% round 50%); transform: scale(1.08); filter: blur(10px) saturate(.6); opacity: .4;
+  transition: clip-path 1.3s cubic-bezier(.65,0,.35,1), transform 1.6s cubic-bezier(.16,1,.3,1), filter 1.1s ease .2s, opacity .8s ease; }
+.photo.veil.in { clip-path: inset(0 round 12px); transform: none; filter: none; opacity: 1; }
+.photo.fade-left.veil.in { clip-path: inset(0 round 0); }
 
 
 /* Brand quote rises word by word */
@@ -336,7 +337,6 @@ figure.is-shown .pickable { filter: brightness(1.08) saturate(1.1); }
 
 /* What we do and Our impact: plain photos with square corners */
 .work-wrap .lemur, .impact-grid > .photo { border-radius: 0; }
-.work-wrap .lemur.veil, .impact-grid > .photo.veil { clip-path: inset(0 0 100% 0); }
-.work-wrap .lemur.veil.in, .impact-grid > .photo.veil.in { clip-path: inset(0 0 0 0); }
+.work-wrap .lemur.veil.in, .impact-grid > .photo.veil.in { clip-path: inset(0 round 0); }
 .lang .flag { width: 18px; height: 12px; object-fit: cover; vertical-align: -.12em; margin-right: .3em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(23,18,31,.15); }
 .lang button { display: inline-flex; align-items: center; gap: .35em; } .lang .flag { margin-right: 0; flex: none; } .lang { flex-shrink: 0; }

@@ -3,6 +3,11 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v26
+- Photos now morph in as you scroll to them: each starts as a soft, blurred rounded
+  shape and grows into the full photo as it comes into focus (instead of the
+  top-down wipe). Reduced motion still shows photos straight away.
+
 ## v25
 - Language switch: the flags are now small images (assets/flags) instead of emoji,
   so they show on Windows too, where browsers draw flag emoji as letters.
