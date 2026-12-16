@@ -3,6 +3,11 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v16
+- News & events photos are clickable: each opens full screen, and you can swipe,
+  scroll sideways, use the arrows or the keyboard to move through that card's
+  photos, with captions and a counter. Esc or the × closes it. Works in French too.
+
 ## v15
 - News & events: a second card, "A new school in Ambinanindranofotaka" (August 2026),
   with a description in English and French, the school seen from the path, and
