@@ -3,6 +3,10 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v25
+- Language switch: the flags are now small images (assets/flags) instead of emoji,
+  so they show on Windows too, where browsers draw flag emoji as letters.
+
 ## v24
 - The footer shows the version as "V24" instead of "Version 24".
 - Language switch: a flag beside each language (🇬🇧 EN, 🇫🇷 FR), stacked one above
