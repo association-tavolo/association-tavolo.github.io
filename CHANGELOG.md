@@ -3,6 +3,9 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v14
+- Removed the lemur drawing from the hero.
+
 ## v13
 - Join us: a red "Fill in the membership form" button (French: "Remplir le formulaire
   d’adhésion") opens the TAVOLO membership Google Form in a new tab. The form asks
