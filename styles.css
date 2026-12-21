@@ -140,6 +140,11 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 .partners a:hover img, .partners a:focus-visible img { filter: none; opacity: 1; }
 .partners .logo-zoo img { height: 96px; }
 .partners .logo-hunter img { height: 58px; }
+/* Primate Molecular Ecology Lab: the logo is already dark, so on hover it fades to a purple version */
+.partners .logo-pmel a { position: relative; }
+.partners .logo-pmel .logo-color { position: absolute; inset: 0; filter: none; opacity: 0; }
+.partners .logo-pmel a:hover .logo-color, .partners .logo-pmel a:focus-visible .logo-color { opacity: 1; }
+.partners .logo-pmel a:hover img:not(.logo-color), .partners .logo-pmel a:focus-visible img:not(.logo-color) { opacity: 0; }
 
 /* Join, support, contact */
 .join-grid { display: grid; grid-template-columns: 1.1fr 1fr .9fr; gap: clamp(2rem, 4vw, 3.5rem); align-items: start; }
