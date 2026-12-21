@@ -3,6 +3,12 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v36
+- Support our work: the Donate button now opens the TAVOLO donation Google Form in a new
+  tab (name, email, country, way to give, amount, message), instead of an email.
+- Support our work: new MVola box for donors in Madagascar, with the official MVola
+  logo and the association's number (034 29 872 09), in English and French.
+
 ## v34
 - Support our work: "Write to us" now opens a new Gmail message to
   associationtavolo@gmail.com in a new tab (subject "Partnership with TAVOLO"), in English
