@@ -3,6 +3,10 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v33
+- Contact and footer: the emojis are replaced by simple line icons (envelope, phone,
+  chat bubble, map pin) drawn in the text colour.
+
 ## v32
 - Contact: a small emoji before each contact (✉️ email, 📞 phone, 💬 WhatsApp, 📍 address).
 - Footer: the association's email, associationtavolo@gmail.com.

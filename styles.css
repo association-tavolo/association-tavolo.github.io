@@ -150,7 +150,11 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 .section-purple .btn-light { color: var(--red); text-decoration: none; }
 .contact-list { list-style: none; margin: 0 0 1rem; padding: 0; }
 .contact-list li { margin-bottom: .55rem; }
-.ci { display: inline-block; width: 1.5em; }
+.contact-list li { display: flex; align-items: center; gap: .65rem; }
+.ci { flex: none; width: 1.15em; height: 1.15em; vertical-align: -.2em; opacity: .85; }
+.address { gap: .65rem; align-items: flex-start; }
+.address .ci { margin-top: .15em; }
+.footer-mail .ci { margin-right: .4em; width: 1em; height: 1em; }
 .address { display: flex; }
 .footer-mail { color: inherit; }
 .address { margin: 0; opacity: .8; font-size: .92rem; }
