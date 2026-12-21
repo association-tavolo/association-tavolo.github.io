@@ -3,6 +3,26 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v29
+Changes from Andrea Baden's review (email of 16 December 2026), supported by Randy Junge.
+- Who we are: the association is described as a conservation association, with a new
+  paragraph on the name (TAVOLO = "Tontolo Arovana, Volavolaina ho Lovainjafy", and a
+  favourite food of Varecia). "Field sites" is now "field site": Mangevo, about 35 km
+  south of Ranomafana village, in the southernmost parcel of Ranomafana National Park.
+- Our impact: Infrastructure added first (primary school, lab in the RRLP house,
+  equipment in Mahaliana).
+- News & events: World Lemur Day now says 19 TAVOLO members took part. New school:
+  Andrea's description (Columbus Zoo and Hunter College, two 30-student classrooms,
+  storage room, latrine, nearly 100 students from five villages) and four new photos
+  from Andrea (ribbon cutting, inside a classroom, veranda, side of the building).
+  Resized for the web, location data removed.
+- Support our work: its own section with a Donate button, the non-profit status,
+  ways to give and funding priorities. The Donate button opens an email for now;
+  point it at the donation page once the Columbus Zoo route is set up.
+- Partners: Centre ValBio added (as a name, no logo yet).
+- Join us: "the President of TAVOLO".
+- Menu: a Donate link.
+
 ## v28
 - Publishing: added a .nojekyll file. GitHub now copies the site as it is instead of
   running it through Jekyll, which the plain HTML site never needed. Builds are
