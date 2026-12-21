@@ -241,6 +241,12 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 .js .work li.active::before { color: var(--red); }
 .no-io .work li::before { color: var(--red); }
 
+/* Our impact: the same, the heading being read turns red, the others stay dimmed */
+.impact h3 { transition: color .4s; }
+.js .impact h3 { color: #b4a9c9; }
+.js .impact.active h3 { color: var(--red); }
+.no-io .impact h3 { color: var(--red); }
+
 /* Parallax photos: the frame keeps the photo's shape; the picture inside moves */
 .px { overflow: hidden; }
 div.px { display: block; }
@@ -260,6 +266,7 @@ div.px { display: block; }
   *, *::before, *::after { animation: none !important; transition: none !important; }
   .js .hero-kicker, .js .hero h1, .js .hero-slogan, .js .hero-actions, .js .hero-emblem { opacity: 1; letter-spacing: .08em; }
   .js .work li::before { color: var(--red); }
+  .js .impact h3 { color: var(--red); }
   .mist { display: none; }
 }
 

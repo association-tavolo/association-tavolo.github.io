@@ -51,23 +51,28 @@
   document.querySelectorAll('main section[id]').forEach(function (s) { spy.observe(s); });
   // at the very top nothing is highlighted: the hero (#home) has no menu link
 
-  // "What we do": light up the item nearest the middle of the screen
-  var items = Array.prototype.slice.call(document.querySelectorAll('.work li'));
-  var list = document.querySelector('.work');
-  var ticking = false;
-  var pick = function () {
-    ticking = false;
-    var r = list.getBoundingClientRect(), mid = window.innerHeight / 2;
-    if (r.bottom < 0 || r.top > window.innerHeight) return;
-    var best = null, bestD = Infinity;
-    items.forEach(function (li) {
-      var b = li.getBoundingClientRect(), d = Math.abs((b.top + b.bottom) / 2 - mid);
-      if (d < bestD) { bestD = d; best = li; }
-    });
-    items.forEach(function (li) { li.classList.toggle('active', li === best); });
+  // "What we do" and "Our impact": light up the item nearest the middle of the screen
+  var spotlight = function (listSel, itemSel) {
+    var list = document.querySelector(listSel);
+    if (!list) return;
+    var items = Array.prototype.slice.call(list.querySelectorAll(itemSel));
+    var ticking = false;
+    var pick = function () {
+      ticking = false;
+      var r = list.getBoundingClientRect(), mid = window.innerHeight / 2;
+      if (r.bottom < 0 || r.top > window.innerHeight) return;
+      var best = null, bestD = Infinity;
+      items.forEach(function (el) {
+        var b = el.getBoundingClientRect(), d = Math.abs((b.top + b.bottom) / 2 - mid);
+        if (d < bestD) { bestD = d; best = el; }
+      });
+      items.forEach(function (el) { el.classList.toggle('active', el === best); });
+    };
+    window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(pick); } }, { passive: true });
+    pick();
   };
-  window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(pick); } }, { passive: true });
-  pick();
+  spotlight('.work', 'li');
+  spotlight('.impact-list', '.impact');
 
   if (still) return;
 

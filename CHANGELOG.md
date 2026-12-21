@@ -3,6 +3,13 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v34
+- Support our work: "Write to us" now opens a new Gmail message to
+  associationtavolo@gmail.com in a new tab (subject "Partnership with TAVOLO"), in English
+  and French.
+- Our impact: works like "What we do". As you scroll, the heading of the item in the
+  middle of the screen turns red and the others stay dimmed.
+
 ## v33
 - Contact and footer: the emojis are replaced by simple line icons (envelope, phone,
   chat bubble, map pin) drawn in the text colour.
