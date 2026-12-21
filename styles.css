@@ -150,6 +150,9 @@ h3 { font-size: 1rem; font-weight: 600; margin: 0 0 .35rem; }
 .section-purple .btn-light { color: var(--red); text-decoration: none; }
 .contact-list { list-style: none; margin: 0 0 1rem; padding: 0; }
 .contact-list li { margin-bottom: .55rem; }
+.ci { display: inline-block; width: 1.5em; }
+.address { display: flex; }
+.footer-mail { color: inherit; }
 .address { margin: 0; opacity: .8; font-size: .92rem; }
 /* Join + contact */
 .join { align-items: start; }
