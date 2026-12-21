@@ -341,7 +341,7 @@ figure.is-shown .pickable { filter: brightness(1.08) saturate(1.1); }
 .lang .flag { width: 18px; height: 12px; object-fit: cover; vertical-align: -.12em; margin-right: .3em; border-radius: 2px; box-shadow: 0 0 0 1px rgba(23,18,31,.15); }
 .lang button { display: inline-flex; align-items: center; gap: .35em; } .lang .flag { margin-right: 0; flex: none; } .lang { flex-shrink: 0; }
 
-/* v29: Support our work section, Centre ValBio name card, two-column join */
+/* v29: Support our work section, two-column join */
 .join-grid-2 { grid-template-columns: 1.2fr 1fr; }
 .give-top { display: grid; grid-template-columns: 1fr auto; gap: 1.5rem 3rem; align-items: start; }
 .give-top .lead { margin-top: 0; }
@@ -357,9 +357,6 @@ figure.is-shown .pickable { filter: brightness(1.08) saturate(1.1); }
 .wish-list li:last-child { border-bottom: 1px solid var(--line); }
 .wish-list b { font-family: var(--display); font-weight: 400; font-size: 1.6rem; line-height: 1; color: var(--purple, #492080); white-space: nowrap; }
 .give-note { margin: 1.3rem 0 0; font-size: .95rem; color: var(--ink-soft); }
-.partners .partner-name a { text-decoration: none; color: var(--ink, #222); font-family: var(--display); text-transform: uppercase; font-size: 2.2rem; line-height: 1; letter-spacing: .02em; opacity: .75; transition: opacity .35s, color .35s; }
-.partners .partner-name small { display: block; font-family: inherit; font-size: .9rem; letter-spacing: .12em; opacity: .8; margin-top: .25rem; }
-.partners .partner-name a:hover, .partners .partner-name a:focus-visible { opacity: 1; color: var(--purple, #492080); }
 @media (max-width: 900px) {
   .join-grid-2, .give-top, .give-grid { grid-template-columns: 1fr; }
   .give-list { grid-template-columns: 1fr; }

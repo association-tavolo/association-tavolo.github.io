@@ -8,6 +8,9 @@ Every version published to the live site gets a number. Each is tagged in git
   at its own shape, with a soft blurred copy of it filling the space around. The slider
   photos no longer zoom with the parallax, so nothing is cut off at the edges.
 
+## v30
+- Partners: Centre ValBio removed until a partnership is formalised.
+
 ## v29
 Changes from Andrea Baden's review (email of 16 December 2026), supported by Randy Junge.
 - Who we are: the association is described as a conservation association, with a new
