@@ -85,14 +85,6 @@
     box.appendChild(img);
     frames.push({ box: box, img: img });
   });
-  function collectSlides() {
-    document.querySelectorAll('.em-slide').forEach(function (s) {
-      var img = s.querySelector('.photo');
-      if (!img || s._px) return;
-      s._px = true; s.classList.add('px');
-      frames.push({ box: s, img: img });
-    });
-  }
   var pxTicking = false;
   function parallax() {
     pxTicking = false;
@@ -108,7 +100,7 @@
   function ask() { if (!pxTicking) { pxTicking = true; requestAnimationFrame(parallax); } }
   window.addEventListener('scroll', ask, { passive: true });
   window.addEventListener('resize', ask);
-  document.addEventListener('DOMContentLoaded', function () { collectSlides(); ask(); });
+  document.addEventListener('DOMContentLoaded', ask);
   ask();
 
   // Section headings rise from behind a mask; divider lines draw across

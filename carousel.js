@@ -21,6 +21,7 @@
     function slide(img, cap) {
       var s = document.createElement('figure');
       s.className = 'em-slide';
+      s.style.setProperty('--em-bg', 'url("' + img.getAttribute('src') + '")');
       img.classList.remove('veil'); img.classList.add('in');
       s.appendChild(img);
       if (cap) { var c = document.createElement('figcaption'); c.textContent = cap; s.appendChild(c); }

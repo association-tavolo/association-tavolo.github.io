@@ -3,6 +3,11 @@
 Every version published to the live site gets a number. Each is tagged in git
 (`v1`, `v2`, …), and the live page shows its number at the bottom of the footer.
 
+## v30
+- News & events: the big slider photo is no longer cropped. Each photo is shown whole,
+  at its own shape, with a soft blurred copy of it filling the space around. The slider
+  photos no longer zoom with the parallax, so nothing is cut off at the edges.
+
 ## v29
 Changes from Andrea Baden's review (email of 16 December 2026), supported by Randy Junge.
 - Who we are: the association is described as a conservation association, with a new
